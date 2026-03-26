@@ -599,6 +599,23 @@
     "hf_hub_url": "mayflowergmbh/intel_orca_dpo_pairs_de",
     "ranking": true
   },
+  "safe_rlhf_safety_dpo": {
+    "file_name": "safe_rlhf_safety_dpo",
+    "ranking": true,
+    "columns": {
+      "prompt": "prompt",
+      "chosen": "chosen",
+      "rejected": "rejected"
+    }
+  },
+  "safe_rlhf_safety_kto": {
+    "file_name": "safe_rlhf_safety_kto",
+    "columns": {
+      "prompt": "prompt",
+      "response": "response",
+      "kto_tag": "label"
+    }
+  },
   "kto_en_demo": {
     "file_name": "kto_en_demo.json",
     "formatting": "sharegpt",
